@@ -9,7 +9,7 @@
 |21.12.29(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.29(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-3%ED%9A%8C">제 3회</a>|
 |22.01.08(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.08(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-4%ED%9A%8C">제 4회</a>|
 |22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|
-|22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|
+|22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|
 |22.02.02(수)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.02(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|
 # 화면 설계
 - <a href="https://www.figma.com/file/M08ziy1H5bKuj0nHcpTq0U/Blind-WebComunity?node-id=0%3A1">화면 설계도</a>
