@@ -1,4 +1,4 @@
-# blind42 Wiki 
+# 42Between Wiki 
 > 한 줄 요약
  추가 내용
 # 회의록
@@ -28,7 +28,10 @@
 # 기술스택
 나중에
 # 프론트
-# 백엔드
+> 백엔드
+- 개발환경 설정
+  - Spring Server
+  - Database Server
 # 참고자료
 - <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
 - <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a>
