@@ -30,16 +30,17 @@
 > 백엔드
 - 개발환경
   - Spring / JDK Version
-  - Spring Dependency
-  - Spring Server Setting
-    - KT Cloud
-    - Port-Forwarding
-    - tomcat Install
-    - Spring upload
   - MySql Version
-  - Mysql Server Setting
-    - Port-Forwarding
-    - mysql Install
+  - Spring Dependency
+  - Server Setting
+    - KT Cloud
+    - Port-Forwading
+    - Spring Server Setting
+      - tomcat Install
+      - Spring upload
+    - Mysql Server Setting
+      - Port-Forwarding
+      - mysql Install
   - DB ERD
 # 참고자료
 - <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
