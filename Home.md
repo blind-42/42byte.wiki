@@ -26,12 +26,14 @@
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
 
 > 프론트
-- 개발환경 구축
+- 개발환경
 > 백엔드
-- 개발환경 구축
-  - Spring Server
-  - Database Server
-- 데이터 설계 
+- 개발환경
+  - Spring Version
+  - MySql Version
+  - Spring Server Setting
+  - Mysql Server Setting
+  - 데이터 설계 
 # 참고자료
 - <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
 - <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a>
