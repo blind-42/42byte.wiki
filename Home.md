@@ -29,9 +29,14 @@
 - 개발환경
 > 백엔드
 - 개발환경
-  - Spring Version
-  - MySql Version
+  - Spring / JDK Version
+  - Spring Dependency
   - Spring Server Setting
+    - KT Cloud
+    - Port-Forwarding
+    - tomcat Install
+    - Spring upload
+  - MySql Version
   - Mysql Server Setting
   - 데이터 설계 
 # 참고자료
