@@ -26,6 +26,7 @@
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
 
 > 프론트
+- 개발환경 설정
 > 백엔드
 - 개발환경 설정
   - Spring Server
