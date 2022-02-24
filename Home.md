@@ -1,4 +1,4 @@
-# 42Between Wiki 
+# 42Byte Wiki 
 > 한 줄 요약
  추가 내용
 # 회의록
