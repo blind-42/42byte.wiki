@@ -13,6 +13,8 @@
 |22.02.02(수)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.02(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|
 |22.02.12(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.12(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-8%ED%9A%8C">제 8회</a>|
 |22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|
+|22.02.17(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|
+
 
 # 화면 설계
 - <a href="https://www.figma.com/file/M08ziy1H5bKuj0nHcpTq0U/Blind-WebComunity?node-id=0%3A1">화면 설계도</a>
