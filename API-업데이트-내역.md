@@ -4,11 +4,11 @@
 #API 추가
 - 게시판 리스트 조회
 - 대댓글 생성 ( POST /recommend )
-    - Header
+    - header
         - Authorization
-    - Query
+    - query
         - commentId=1  
-    - Body 
+    - body 
         - {“content” : “대댓글 내용”}
 - 나의 게시판 조회
     - /mypage/board
