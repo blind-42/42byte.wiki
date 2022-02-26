@@ -2,35 +2,30 @@
 
 #업데이트 내역
 #API 추가
-- Board
-    - 게시판 리스트 조회
-- Comment
-    - 대댓글 생성 
-        - POST /recommend
-        - Header
-            - Authorization Bearer ~
-        - query
-            - ?commentId=1  
-        - body 
-            - {“content” : “대댓글 내용”}
-- MyPage
-    - 나의 게시판 조회
-        - GET /mypage/board
-        - Header
-            - Authorization
-- Blame
-    - 게시글 신고 추가
-        - /blame/post
-        - Header
-            - Authorization Bearer ~
-        - body 
-            - {“issue” : “신고 내용”}
-    - 댓글 신고 추가
-        - /blame/comment
-        - Header
-            - Authorization
-        - body 
-            - {“issue” : “신고 내용”}
+- 게시판 리스트 조회
+- 대댓글 생성 ( POST /recommend )
+    - Header
+        - Authorization
+    - Query
+        - commentId=1  
+    - Body 
+        - {“content” : “대댓글 내용”}
+- 나의 게시판 조회
+    - /mypage/board
+    - Header
+        - Authorization
+- 게시글 신고 추가
+    - /blame/post
+    - Header
+        - Authorization
+    - body 
+        - {“issue” : “신고 내용”}
+- 댓글 신고 추가
+    - /blame/comment
+    - Header
+        - Authorization
+    - body 
+        - {“issue” : “신고 내용”}
 - Admin
     - 관리자 등록
         - /admin/user
