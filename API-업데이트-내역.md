@@ -5,11 +5,11 @@
 > 게시판 리스트 조회 - GET / board/list
 - 내용 없음
 > 대댓글 생성 - POST /recommend
-- header
+- 헤더
     - Authorization Bearer ~
-- query
+- 쿼리
     - commentId=1 (대상 댓글 ID)
-- body 
+- 바디 
     - {“content” : “대댓글 내용”}
 > 나의 게시판 조회 - GET /mypage/board
 - Header
