@@ -6,23 +6,23 @@
     - 게시판 리스트 조회
 - Comment
     - 대댓글 생성 
-        - /recommend
+        - POST /recommend
         - Header
-            - Authorization
+            - Authorization Bearer ~
         - query
             - ?commentId=1  
         - body 
             - {“content” : “대댓글 내용”}
 - MyPage
     - 나의 게시판 조회
-        - /mypage/board
+        - GET /mypage/board
         - Header
             - Authorization
 - Blame
     - 게시글 신고 추가
         - /blame/post
         - Header
-            - Authorization
+            - Authorization Bearer ~
         - body 
             - {“issue” : “신고 내용”}
     - 댓글 신고 추가
