@@ -3,6 +3,7 @@
 #업데이트 내역
 #API 추가
 > 게시판 리스트 조회 - GET / board/list
+- Empty
 > 대댓글 생성 - POST /recommend
 - header
     - Authorization Bearer ~
