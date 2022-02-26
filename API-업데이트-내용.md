@@ -1,6 +1,6 @@
 2022.02.26 (금)
 
-#API 추가
+# API 추가
 > 게시판 리스트 조회 - GET / board/list
 - 내용 없음
 > 대댓글 생성 - POST /recommend
@@ -60,7 +60,7 @@
 - query
     - commentId=1
 
-# API 수정
+#  API 수정
 > 게시판 생성
     - 헤더에 Authorization 추가
     - 중복된 이름의 게시판 생성 시 400 응답코드 
