@@ -7,6 +7,7 @@
     - header
         - Authorization
     - query
+        - 댓글 ID
         - commentId=1  
     - body 
         - {“content” : “대댓글 내용”}
