@@ -1,7 +1,7 @@
 2022.02.26 (금)
 
-# 게시판 리스트 조회 - GET / board/list
-- 내용 없음
+# 게시판 리스트 조회
+GET / board/list
 # 대댓글 생성
 POST /recommend
 - header
@@ -10,7 +10,8 @@ POST /recommend
     - commentId=1 (대상 댓글 ID)
 - body
     - {“content” : “대댓글 내용”}
-> 나의 게시판 조회 - GET /mypage/board
+# 나의 게시판 조회
+GET /mypage/board
 - Header
     - Authorization Bearer ~
 > 게시글 신고 추가 - POST /blame/post
@@ -18,43 +19,54 @@ POST /recommend
     - Authorization Bearer ~
 - body 
     - {“issue” : “게시글 신고 내용”}
-> 댓글 신고 추가 (Post /blame/comment)
+# 댓글 신고 추가
+Post /blame/comment
 - Header
     - Authorization Bearer ~
 - body 
     - {“issue” : “댓글 신고 내용”}
-> 관리자 등록 - POST /admin/user
+
+# 관리자 등록POST /admin/user
 - Header
     - Authorization Bearer ~
 - query
     - userId=1
-> 관리자 해제 - DELETE /admin/user
+
+# 관리자 해제 
+DELETE /admin/user
 - Header
     - Authorization Bearer ~
 - query
     - userId=1
-> 매니저 등록 - POST /admin/manager
+# 매니저 등록 
+POST /admin/manager
 - Header
     - Authorization Bearer ~
 - query
     - boardId=1
     - userId=1
-> 매니저 해제 - DELETE /admin/manager
+# 매니저 해제
+DELETE /admin/manager
 - Header
     - Authorization Bearer ~
 - query
     - boardId=1
-> 게시판 영구 삭제 - DELETE /admin/board
+# 게시판 영구 삭제
+DELETE /admin/board
 - Header
     - Authorization Bearer ~
 - query
     - boardId=1
-> 게시글 영구 삭제 - DELETE /admin/post
+
+# 게시글 영구 삭제
+DELETE /admin/post
 - Header
     - Authorization Bearer ~
 - query
     - postId=1
-> 댓글 영구 삭제 - DELETE /admin/comment
+
+# 댓글 영구 삭제
+DELETE /admin/comment
 - Header
     - Authorization Bearer ~
 - query
