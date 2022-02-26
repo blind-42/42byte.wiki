@@ -2,7 +2,8 @@
 
 # 게시판 리스트 조회 - GET / board/list
 - 내용 없음
-# 대댓글 생성 - POST /recommend
+# 대댓글 생성
+POST /recommend
 - header
     - Authorization Bearer ~
 - query
