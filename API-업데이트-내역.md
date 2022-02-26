@@ -7,7 +7,7 @@
 - header
     - Authorization Bearer ~
 - query
-    - 대상 댓글 ID : commentId=1  
+    - 대상 댓글 ID / commentId=1  
 - body 
     - 대댓글 내용 : {“content” : “대댓글 내용”}
 > 나의 게시판 조회 (GET /mypage/board)
