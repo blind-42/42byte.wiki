@@ -5,11 +5,11 @@
 > 게시판 리스트 조회 - GET / board/list
 - 내용 없음
 > 대댓글 생성 - POST /recommend
-- 헤더
+- header
     - Authorization Bearer ~
-- 쿼리
+- query
     - commentId=1 (대상 댓글 ID)
-- 바디 
+- body
     - {“content” : “대댓글 내용”}
 > 나의 게시판 조회 - GET /mypage/board
 - Header
@@ -24,21 +24,42 @@
     - Authorization Bearer ~
 - body 
     - {“issue” : “댓글 신고 내용”}
-> Admin
-    - 관리자 등록
-        - /admin/user
-    - 관리자 해제
-        - /admin/user
-    - 매니저 등록
-        - /admin/manager
-    - 매니저 해제
-        - /admin/manager
-    - 게시판 영구 삭제
-        - /admin/board
-    - 게시글 영구 삭제
-        - /admin/post
-    - 댓글 영구 삭제
-        - /admin/comment
+> 관리자 등록 - POST /admin/user
+- Header
+    - Authorization Bearer ~
+- query
+    - userId=1
+> 관리자 해제 - DELETE /admin/user
+- Header
+    - Authorization Bearer ~
+- query
+    - userId=1
+> 매니저 등록 - POST /admin/manager
+- Header
+    - Authorization Bearer ~
+- query
+    - boardId=1
+    - userId=1
+> 매니저 해제 - DELETE /admin/manager
+- Header
+    - Authorization Bearer ~
+- query
+    - boardId=1
+> 게시판 영구 삭제 - DELETE /admin/board
+- Header
+    - Authorization Bearer ~
+- query
+    - boardId=1
+> 게시글 영구 삭제 - DELETE /admin/post
+- Header
+    - Authorization Bearer ~
+- query
+    - postId=1
+> 댓글 영구 삭제 - DELETE /admin/comment
+- Header
+    - Authorization Bearer ~
+- query
+    - commentId=1
 
  API 수정
 - 게시판 생성
