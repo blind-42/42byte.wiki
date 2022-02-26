@@ -3,17 +3,17 @@
 #업데이트 내역
 #API 추가
 - 게시판 리스트 조회
-> 대댓글 생성 POST /recommend
+> 대댓글 생성 - POST /recommend
 - header
     - Authorization Bearer ~
 - query
     - commentId=1 (대상 댓글 ID)
 - body 
     - {“content” : “대댓글 내용”}
-> 나의 게시판 조회 (GET /mypage/board)
+> 나의 게시판 조회 - GET /mypage/board
 - Header
     - Authorization Bearer ~
-> 게시글 신고 추가 (POST /blame/post)
+> 게시글 신고 추가 - POST /blame/post
 - Header
     - Authorization Bearer ~
 - body 
