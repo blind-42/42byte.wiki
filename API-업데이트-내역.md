@@ -7,22 +7,22 @@
 - header
     - Authorization Bearer ~
 - query
-    - 대상 댓글 ID / commentId=1  
+    - commentId=1 (대상 댓글 ID)
 - body 
-    - 대댓글 내용 : {“content” : “대댓글 내용”}
+    - {“content” : “대댓글 내용”}
 > 나의 게시판 조회 (GET /mypage/board)
 - Header
     - Authorization Bearer ~
 > 게시글 신고 추가 (POST /blame/post)
-    - Header : Authorization Bearer ~
-    - body 
-        - {“issue” : “신고 내용”}
-> 댓글 신고 추가
-    - /blame/comment
-    - Header
-        - Authorization
-    - body 
-        - {“issue” : “신고 내용”}
+- Header
+    - Authorization Bearer ~
+- body 
+    - {“issue” : “게시글 신고 내용”}
+> 댓글 신고 추가 (Post /blame/comment)
+- Header
+    - Authorization Bearer ~
+- body 
+    - {“issue” : “댓글 신고 내용”}
 > Admin
     - 관리자 등록
         - /admin/user
