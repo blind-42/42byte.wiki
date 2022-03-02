@@ -30,6 +30,207 @@
 > 프론트
 - 개발환경
 > 백엔드
+- 패키지 구조
+~~~
+com
+└── blind
+    └── api
+        ├── ApiApplication.java
+        ├── ServletInitializer.java
+        ├── domain
+        │   ├── admin
+        │   │   ├── contorller
+        │   │   │   ├── AdminController.java
+        │   │   │   └── AdminControllerImpl.java
+        │   │   └── service
+        │   │       ├── AdminService.java
+        │   │       └── AdminServiceImpl.java
+        │   ├── blame
+        │   │   ├── controller
+        │   │   │   ├── BlameController.java
+        │   │   │   └── BlameControllerImpl.java
+        │   │   ├── domain
+        │   │   │   ├── CommentBlame.java
+        │   │   │   └── PostBlame.java
+        │   │   ├── dto
+        │   │   │   ├── BlameRequestDTO.java
+        │   │   │   └── BlameResponseDTO.java
+        │   │   ├── repository
+        │   │   │   ├── CommentBlameRepository.java
+        │   │   │   └── PostBlameRepository.java
+        │   │   └── service
+        │   │       ├── BlameService.java
+        │   │       └── BlameServiceImpl.java
+        │   ├── board
+        │   │   └── v1
+        │   │       ├── controller
+        │   │       │   ├── BoardController.java
+        │   │       │   └── BoardControllerImpl.java
+        │   │       ├── domain
+        │   │       │   └── Board.java
+        │   │       ├── dto
+        │   │       │   ├── BoardDTO.java
+        │   │       │   ├── BoardPageResponseDTO.java
+        │   │       │   ├── BoardRequestDTO.java
+        │   │       │   └── BoardResponseDTO.java
+        │   │       ├── repository
+        │   │       │   └── BoardRepository.java
+        │   │       └── service
+        │   │           ├── BoardService.java
+        │   │           └── BoardServiceImpl.java
+        │   ├── comment
+        │   │   ├── controller
+        │   │   │   ├── CommentController.java
+        │   │   │   ├── CommentControllerImpl.java
+        │   │   │   ├── ReCommentController.java
+        │   │   │   └── ReCommentControllerImpl.java
+        │   │   ├── domain
+        │   │   │   └── Comment.java
+        │   │   ├── dto
+        │   │   │   ├── CommentDTO.java
+        │   │   │   ├── CommentMyDTO.java
+        │   │   │   ├── CommentRequestDTO.java
+        │   │   │   ├── CommentResponseDTO.java
+        │   │   │   └── ReCommentDTO.java
+        │   │   ├── repository
+        │   │   │   └── CommentRepository.java
+        │   │   └── service
+        │   │       ├── CommentService.java
+        │   │       ├── CommentServiceImpl.java
+        │   │       ├── ReCommentService.java
+        │   │       └── ReCommentServiceImpl.java
+        │   ├── like
+        │   │   ├── controller
+        │   │   │   ├── LikeController.java
+        │   │   │   └── LikeControllerImpl.java
+        │   │   ├── domain
+        │   │   │   ├── CommentLike.java
+        │   │   │   └── PostLike.java
+        │   │   ├── repository
+        │   │   │   ├── CommentLikeRepository.java
+        │   │   │   └── PostLikeRepository.java
+        │   │   └── service
+        │   │       ├── LikeService.java
+        │   │       └── LikeServiceImpl.java
+        │   ├── post
+        │   │   └── v2
+        │   │       ├── controller
+        │   │       │   ├── PostController.java
+        │   │       │   └── PostControllerImpl.java
+        │   │       ├── domain
+        │   │       │   └── Post.java
+        │   │       ├── dto
+        │   │       │   ├── PostDTO.java
+        │   │       │   ├── PostDetailDTO.java
+        │   │       │   ├── PostRequestDTO.java
+        │   │       │   └── PostResponseDTO.java
+        │   │       ├── repository
+        │   │       │   └── PostRepository.java
+        │   │       └── service
+        │   │           ├── PostService.java
+        │   │           └── PostServiceImpl.java
+        │   ├── security
+        │   │   ├── jwt
+        │   │   │   └── v1
+        │   │   │       ├── domain
+        │   │   │       │   ├── Token.java
+        │   │   │       │   └── UserIdMapping.java
+        │   │   │       ├── repository
+        │   │   │       │   └── TokenRepository.java
+        │   │   │       └── service
+        │   │   │           ├── TokenService.java
+        │   │   │           └── TokenServiceImpl.java
+        │   │   └── oauth
+        │   │       └── v2
+        │   │           ├── config
+        │   │           │   ├── properties
+        │   │           │   │   ├── AppProperties.java
+        │   │           │   │   └── CorsProperties.java
+        │   │           │   └── security
+        │   │           │       ├── JwtConfig.java
+        │   │           │       └── SecurityConfig.java
+        │   │           ├── domain
+        │   │           │   ├── ProviderType.java
+        │   │           │   └── UserPrincipal.java
+        │   │           ├── exception
+        │   │           │   ├── RestAuthenticationEntryPoint.java
+        │   │           │   └── TokenValidFailedException.java
+        │   │           ├── filter
+        │   │           │   ├── CustomAuthenticationProcessingFilter.java
+        │   │           │   └── TokenAuthenticationFilter.java
+        │   │           ├── handler
+        │   │           │   ├── OAuthAuthenticationFailureHandler.java
+        │   │           │   ├── OAuthAuthenticationSuccessHandler.java
+        │   │           │   └── TokenAccessDeniedHandler.java
+        │   │           ├── info
+        │   │           │   ├── OAuthUserInfo.java
+        │   │           │   ├── OAuthUserInfoFactory.java
+        │   │           │   └── impl
+        │   │           │       └── FortyTwoOAuthUserInfo.java
+        │   │           ├── repository
+        │   │           │   ├── OAuthAuthorizationRequestBasedOnCookieRepository.java
+        │   │           │   └── UserRefreshTokenRepository.java
+        │   │           ├── service
+        │   │           │   ├── CustomOAuth2UserService.java
+        │   │           │   ├── CustomUserDetailsService.java
+        │   │           │   └── OAuthUserService.java
+        │   │           └── token
+        │   │               ├── AuthToken.java
+        │   │               └── AuthTokenProvider.java
+        │   └── user
+        │       └── v2
+        │           ├── controller
+        │           │   ├── UserController.java
+        │           │   └── UserControllerImpl.java
+        │           ├── domain
+        │           │   ├── RoleType.java
+        │           │   └── User.java
+        │           ├── repository
+        │           │   └── UserRepository.java
+        │           └── service
+        │               └── UserService.java
+        ├── global
+        │   ├── Trace
+        │   │   ├── annotation
+        │   │   │   └── Trace.java
+        │   │   ├── aspect
+        │   │   │   └── TraceAspect.java
+        │   │   ├── domain
+        │   │   │   ├── TraceId.java
+        │   │   │   └── TraceStatus.java
+        │   │   ├── pointcut
+        │   │   │   └── TracePointcut.java
+        │   │   └── service
+        │   │       ├── LogTrace.java
+        │   │       └── ThreadLocalLogTrace.java
+        │   ├── config
+        │   │   ├── SwaggerConfig.java
+        │   │   ├── ValidateConfig.java
+        │   │   └── WebConfig.java
+        │   ├── dto
+        │   │   ├── PageResponseDTO.java
+        │   │   └── ResponseDTO.java
+        │   ├── entity
+        │   │   ├── BaseTimeEntity.java
+        │   │   └── ErrorResult.java
+        │   ├── exception
+        │   │   ├── BusinessException.java
+        │   │   ├── entity
+        │   │   │   ├── ExceptionCode.java
+        │   │   │   ├── ExceptionEntity.java
+        │   │   │   └── ExceptionReponse.java
+        │   │   └── handler
+        │   │       └── ControllerExceptionAdvice.java
+        │   ├── utils
+        │   │   ├── ApplicationYmlRead.java
+        │   │   ├── CookieUtil.java
+        │   │   └── HeaderUtil.java
+        │   └── validate
+        │       └── ValidateAspect.java
+        └── web
+            └── management
+                └── ManagementController.java
+~~~
 - 개발환경
   - Spring / JDK Version
   - MySql Version
