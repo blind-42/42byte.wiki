@@ -15,7 +15,7 @@
 |22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|---|
 |22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|---|
 |22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 11회</a>|---|
-|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 12회</a>|---|
+|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-12%ED%9A%8C">제 12회</a>|---|
 
 
 # 화면 설계
