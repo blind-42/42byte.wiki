@@ -8,7 +8,7 @@
 |21.12.22(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.22(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|[기 획] - 화면 흐름도 작성 · API 스펙 설계|
 |21.12.29(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.29(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-3%ED%9A%8C">제 3회</a>|[기 획] - 화면 설계 업데이트 · 기능 정의 업데이트|
 |22.01.08(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.08(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-4%ED%9A%8C">제 4회</a>|[기 획] - 로고 디자인 검토 · 정책 정의서 설계 · 기타|
-|22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|[개 발] - 개발 진행 공유 · 게시판 CRUD 및 UI 구현 |
+|22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|[개 발] - 진행 내용 공유 · 게시판 CRUD 및 UI 구현 |
 |22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|---|
 |22.02.02(수)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.02(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|---|
 |22.02.12(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.12(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-8%ED%9A%8C">제 8회</a>|---|
