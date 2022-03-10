@@ -23,7 +23,8 @@
 - <a href="https://www.figma.com/file/SSYkA2SFuFR9vsbMnWToA3/42Byte-Page-FlowChart-2.0.0?node-id=0%3A1">화면 페이지 흐름도 ver2.0</a> (22.03.10)
 # 정책정의서
 - <a href="https://github.com/blind-42/Blind42/wiki/%EC%A0%95%EC%B1%85-%EC%A0%95%EC%9D%98%EC%84%9C(1.3-update)">정책정의서</a>
-# API 문서
+# 데이터 설계
+- <a href="https://www.erdcloud.com/d/YN4RBE2DdyfGACwFv">ERD Cloud</a>
 
 # 기술 명세서
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
