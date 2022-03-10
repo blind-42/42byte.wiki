@@ -2,20 +2,20 @@
 > 한 줄 요약
  추가 내용
 # 회의록
-|날 짜|회 차|
-|------|---|
-|21.12.09(목)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.09(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-1%ED%9A%8C">제 1회</a>|
-|21.12.22(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.22(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|
-|21.12.29(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.29(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-3%ED%9A%8C">제 3회</a>|
-|22.01.08(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.08(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-4%ED%9A%8C">제 4회</a>|
-|22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|
-|22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|
-|22.02.02(수)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.02(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|
-|22.02.12(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.12(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-8%ED%9A%8C">제 8회</a>|
-|22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|
-|22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|
-|22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 11회</a>|
-|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 12회</a>|
+|날 짜|회 차|주 제|
+|------|---|---|
+|21.12.09(목)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.09(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-1%ED%9A%8C">제 1회</a>|---|
+|21.12.22(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.22(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|---|
+|21.12.29(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.29(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-3%ED%9A%8C">제 3회</a>|---|
+|22.01.08(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.08(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-4%ED%9A%8C">제 4회</a>|---|
+|22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|---|
+|22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|---|
+|22.02.02(수)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.02(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|---|
+|22.02.12(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.12(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-8%ED%9A%8C">제 8회</a>|---|
+|22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|---|
+|22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|---|
+|22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 11회</a>|---|
+|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 12회</a>|---|
 
 
 # 화면 설계
