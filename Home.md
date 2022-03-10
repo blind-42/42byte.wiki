@@ -25,7 +25,7 @@
 - <a href="https://github.com/blind-42/Blind42/wiki/%EC%A0%95%EC%B1%85-%EC%A0%95%EC%9D%98%EC%84%9C(1.3-update)">정책정의서</a>
     - 참고 -<a href="https://uos.everytime.kr/page/rules">에브리타임</a>
 # API 문서
-- <a href="https://documenter.getpostman.com/view/17801930/UVeNmNZn#9a7fd981-6edd-4bf2-a082-eb9ce692eb6e"> 4242 API 문서  </a>
+
 # 기술 명세서
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
 
