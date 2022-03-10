@@ -2,7 +2,7 @@
 > 한 줄 요약
  추가 내용
 # 회의록
-|날 짜|회 차| 주 요 내 용|
+|날 짜|회 차| 주 요  내 용|
 |------|---|---|
 |21.12.09(목)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.09(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-1%ED%9A%8C">제 1회</a>|프로젝트 기획 (시나리오 · 화면 설계 · 기능 설계)|
 |21.12.22(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.22(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|---|
