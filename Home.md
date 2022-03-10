@@ -15,7 +15,7 @@
 |22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|[개 발] - 진행 사항 공유 · 구현할 기능 정리|
 |22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|[개 발] - 데이터 유효성 검증 · 예외처리 |
 |22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-11%ED%9A%8C">제 11회</a>|[개 발] - 신고 기능 · 대댓글 · 관리자 페이지 구현|
-|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-12%ED%9A%8C">제 12회</a>|---|
+|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-12%ED%9A%8C">제 12회</a>|[개 발] - 프로필 이미지 추가 · UI 개선 · 서비스 배포 구상|
 
 
 # 화면 설계
