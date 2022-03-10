@@ -6,7 +6,7 @@
 |------|---|---|
 |21.12.09(목)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.09(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-1%ED%9A%8C">제 1회</a>|[기 획] - 시나리오 작성 · 화면 구성도 설계 · 기능 정의서 설계|
 |21.12.22(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.22(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-2%ED%9A%8C">제 2회</a>|[기 획] - 화면 흐름도 작성 · API 스펙 설계|
-|21.12.29(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.29(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-3%ED%9A%8C">제 3회</a>|[기 획] - Github Issue 사용방법 · 화면 설계 업데이트 · 기능 정의 업데이트|
+|21.12.29(수)| <a href="https://github.com/blind-42/Blind42/wiki/21.12.29(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-3%ED%9A%8C">제 3회</a>|[기 획] - Github Issue 사용 · 화면 설계 업데이트 · 기능 정의 업데이트|
 |22.01.08(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.08(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-4%ED%9A%8C">제 4회</a>|[기 획] - 로고 디자인 검토 · 정책 정의서 설계 · 기타|
 |22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|[개 발] - 게시판 CRUD · 게시판 UI 구현 |
 |22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|[개 발] - 진행 사항 공유 · 구현할 기능 정리|
