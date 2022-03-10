@@ -11,10 +11,10 @@
 |22.01.20(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.20(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-5%ED%9A%8C">제 5회</a>|[개 발] - 게시판 CRUD 및 UI 구현 |
 |22.01.25(화)| <a href="https://github.com/blind-42/Blind42/wiki/22.01.25(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-6%ED%9A%8C">제 6회</a>|[개 발] - 진행 사항 공유 · 구현할 기능 정리|
 |22.02.02(수)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.02(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-7%ED%9A%8C">제 7회</a>|[개 발] - 반응형 디자인 구현 · Web & DB 서버 구축|
-|22.02.12(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.12(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-8%ED%9A%8C">제 8회</a>|empty|
-|22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|---|
-|22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|---|
-|22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-11%ED%9A%8C">제 11회</a>|---|
+|22.02.12(토)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.12(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-8%ED%9A%8C">제 8회</a>|[개 발] - 로그 추적 구현|
+|22.02.17(목)| <a href="https://github.com/blind-42/Blind42/wiki/22.02.17(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-9%ED%9A%8C">제 9회</a>|[개 발] - 진행 사항 공유 · 구현할 기능 정리|
+|22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|[개 발] - 데이터 유효성 검증 · 예외처리 |
+|22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-11%ED%9A%8C">제 11회</a>|[개 발] - 테스트 서버 구축 · |
 |22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-12%ED%9A%8C">제 12회</a>|---|
 
 
