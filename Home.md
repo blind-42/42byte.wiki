@@ -16,7 +16,7 @@
 |22.02.24(목)| <a href="https://github.com/blind-42/42byte/wiki/22.02.24(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-10%ED%9A%8C">제 10회</a>|[개 발] - 도메인 이름 선정 · 데이터 유효성 검증 · 예외처리 구현|
 |22.03.01(화)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-11%ED%9A%8C">제 11회</a>|[개 발] - 신고 기능 · 대댓글 · 관리자 페이지 구현|
 |22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.03.01(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-12%ED%9A%8C">제 12회</a>|[개 발] - 도메인 등록 · HTTPS적용 · 서비스 배포 구상|
-|22.03.10(목)| <a href="https://github.com/blind-42/42byte/wiki/22.03.12(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-13%ED%9A%8C">제 13회</a>|[테스트] - 메인 서버|
+|22.03.12(토)| <a href="https://github.com/blind-42/42byte/wiki/22.03.12(%ED%86%A0)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%A0%9C-13%ED%9A%8C">제 13회</a>|[테스트] - 메인 서버|
 
 
 # 화면 설계
