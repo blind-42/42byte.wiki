@@ -1,6 +1,8 @@
 # 42Byte 
 > 한 줄 요약
- 추가 내용
+
+# 피드백 내용
+- <a href="https://github.com/blind-42/42byte/wiki/%EC%A7%88%EB%AC%B8---%EC%9A%94%EC%B2%AD%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC-ver-1.0---(3-15)"> 패치 내용정리 ver 1.0 (3/15)
 # 회의록
 |날 짜|회 차| 회 의  내 용|
 |------|---|---|
