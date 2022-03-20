@@ -36,3 +36,6 @@
 - <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
 - <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a>
 - <a href="https://opentutorials.org/course/3405/22007" target="_blank"> oauth란 무엇일까? </a>
+
+# 업데이트
+- <a href="https://github.com/blind-42/42byte/wiki/3---21-update-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC-(ver-1.01)"> 3/21 업데이트</a>
