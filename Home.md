@@ -71,6 +71,12 @@
 - <a href="https://www.figma.com/file/M08ziy1H5bKuj0nHcpTq0U/Blind-WebComunity?node-id=0%3A1">화면 설계도</a>
 - <a href="https://www.figma.com/file/SSYkA2SFuFR9vsbMnWToA3/42Byte-Page-FlowChart-2.0.0?node-id=0%3A1">화면 페이지 흐름도 ver2.0</a> (22.03.10)
 
+## 참고자료
+- <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
+- <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a>
+- <a href="https://opentutorials.org/course/3405/22007" target="_blank"> oauth란 무엇일까? </a>
+
+<!--
 ## 정책정의서
 - <a href="https://github.com/blind-42/42byte/wiki/%EC%A0%95%EC%B1%85-%EC%A0%95%EC%9D%98%EC%84%9C(3.15-update)">정책정의서</a>
 
@@ -79,8 +85,4 @@
 
 ## 기술 명세서
 - <a href="https://drive.google.com/file/d/1lr79IfLlWuW8rv8i4-KBEOZ7UIV5x_va/view?usp=sharing">Oauth 로그인 과정</a>
-
-## 참고자료
-- <a href="https://okdevtv.com/mib/devprocess" target="_blank">개발 프로젝트 진행 순서</a>
-- <a href="https://gist.github.com/ihoneymon/652be052a0727ad59601" target="_blank"> 마크다운 사용법</a>
-- <a href="https://opentutorials.org/course/3405/22007" target="_blank"> oauth란 무엇일까? </a>
+-->
